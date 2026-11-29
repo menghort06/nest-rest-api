@@ -30,6 +30,7 @@ export class UsersService {
   async findAll() {
     const users = await this.userRepository.find();
     const total = await this.userRepository.count();
+    console.log('Total users:', total);
     return {total, users};
   }
 
